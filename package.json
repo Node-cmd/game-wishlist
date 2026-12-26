@@ -1,0 +1,28 @@
+{
+  "name": "game-wishlist",
+  "version": "1.0.0",
+  "description": "Crud simples de wishlist para acompanhamento do preço de jogos",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Node-cmd/game-wishlist.git"
+  },
+  "keywords": [],
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "author": "node-cmd",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Node-cmd/game-wishlist/issues"
+  },
+  "homepage": "https://github.com/Node-cmd/game-wishlist#readme",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
